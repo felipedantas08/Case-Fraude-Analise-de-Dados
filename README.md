@@ -1,1 +1,3 @@
 # Análise de Fraude: Deepdive da situação e do Modelo
+
+Utilizando SQL, foi realizada uma análise de uma base contendo **150.000 transações** com o objetivo de identificar a situação atual desses pedidos em relação ao risco de fraude e seu modelo de score adotado. À partir disso, gerar insights para tomada de decisão sobre revisão do modelo e outras medidas pertinentes para melhorias no processo existente
