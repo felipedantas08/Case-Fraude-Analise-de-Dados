@@ -9,7 +9,7 @@
 
 BEGIN
 
-CREATE OR REPLACE TABLE `ssbx-felipedantas.projeto_modelo_fraude.abt_fraude`
+CREATE OR REPLACE TABLE `ssbx-felipedantas.projeto_modelo_fraude.abt_fraude` -- Comando para criar ou substituir uma tabela usando a consulta à seguir
 AS
 (
 WITH 
@@ -85,6 +85,7 @@ WITH
       `ssbx-felipedantas.projeto_modelo_fraude.scores_modelo`
   )
 
+-- Consulta final que une as informações das outras CTEs, gerando a tabela final que será criada
 SELECT
   t.id_transacao,
   t.data_compra_tranformada as data_compra,
